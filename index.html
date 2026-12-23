@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Air Canvas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Air Canvas</h1>
+    <p id="status" role="status">Click “Start camera” to begin.</p>
+
+    <div id="stage">
+        <video id="video" autoplay playsinline muted></video>
+        <canvas id="drawing"></canvas>
+        <canvas id="cursor"></canvas>
+        <div id="palette"></div>
+    </div>
+
+    <div class="controls">
+        <button id="start">Start camera</button>
+        <button id="clear">Clear</button>
+        <button id="save">Save PNG</button>
+    </div>
+    <p>☝️ Draw &nbsp; ✌️ Move or pick a color at the top &nbsp; 🖐️ Erase</p>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
